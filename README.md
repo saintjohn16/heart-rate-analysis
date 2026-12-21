@@ -43,3 +43,10 @@ Currently in development.
 7. Disclaimer
 
 This project is intended for educational and computational learning purposes only. It is not designed for medical diagnosis or clinical decision-making.
+
+8. Results and Visualisation
+
+The following graph illustrates the variation
+in the sample heart rate measurements.
+
+![Heart Rate Analysis](heart_rate_graph.png)
