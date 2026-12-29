@@ -77,3 +77,13 @@ The following graph illustrates the variation in the sample heart rate measureme
 
 ![Heart Rate Analysis](heart_rate_graph.png)
 
+ 9. Project Limitations
+
+Although this project demonstrates basic statistical analysis and visualisation of heart rate data, several limitations should be considered:
+
+- **Limited Dataset:** The analysis uses only eight sample measurements, which limits the conclusions that can be drawn.
+- **Illustrative Data:** The measurements were manually defined for educational purposes and were not obtained from actual participants.
+- **Limited Variables:** Factors such as age, physical activity, health status and measurement conditions were not considered.
+- **Basic Statistical Analysis:** The project focuses on descriptive statistics and does not include advanced statistical modelling or clinical interpretation.
+
+Future improvements could include using a larger dataset, incorporating additional physiological variables and exploring more advanced biomedical data analysis techniques.
