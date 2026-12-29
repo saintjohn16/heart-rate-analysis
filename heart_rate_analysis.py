@@ -19,3 +19,6 @@ print("-------------------")
 print(f"Average heart rate: {average_rate:.2f} BPM")
 print(f"Maximum heart rate: {maximum_rate} BPM")
 print(f"Minimum heart rate: {minimum_rate} BPM")
+
+standard_deviation = np.std(heart_rates)
+print(f"Standard deviation: {standard_deviation:.2f} BPM")
