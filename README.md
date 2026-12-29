@@ -46,9 +46,26 @@ Currently in development.
 
 This project is intended for educational and computational learning purposes only. It is not designed for medical diagnosis or clinical decision-making.
 
-8. Results and Visualisation
+ 8. Results and Visualisation
 
-The following graph illustrates the variation
-in the sample heart rate measurements.
+The analysis of the eight sample heart rate measurements produced the following statistical results:
+
+| Statistical Measure | Result |
+|---|---:|
+| Average Heart Rate | 77.00 BPM |
+| Maximum Heart Rate | 82 BPM |
+| Minimum Heart Rate | 72 BPM |
+| Standard Deviation | 3.12 BPM |
+
+ Data Interpretation
+
+The calculated average heart rate was 77 BPM. The measurements ranged from 72 BPM to 82 BPM, with a standard deviation of approximately 3.12 BPM.
+
+This indicates that the sample measurements were relatively closely grouped around the average value.
+
+Graphical Representation
+
+The following graph illustrates the variation in the sample heart rate measurements.
 
 ![Heart Rate Analysis](heart_rate_graph.png)
+
