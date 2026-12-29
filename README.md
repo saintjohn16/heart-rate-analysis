@@ -6,13 +6,15 @@ This project explores the use of Python for analysing and visualising human hear
 
 The objective is to develop a simple computational tool that processes heart rate measurements, calculates statistical summaries and displays variations in heart rate over time.
 
- 2. Project Objectives
+2. Project Objectives
 
-- Calculate average heart rate.
-- Identify minimum and maximum heart rate measurements.
-- Analyse variations in heart rate.
-- Visualise heart rate data using graphs.
-- Develop practical Python programming skills in a biomedical engineering context.
+- Calculate the average heart rate from sample measurements.
+- Identify the minimum and maximum heart rate values.
+- Calculate the standard deviation to assess heart rate variability.
+- Analyse variations in heart rate measurements.
+- Visualise heart rate data using Python graphs.
+- Apply basic statistical analysis techniques in a biomedical engineering context.
+- Develop practical Python programming skills for biomedical data analysis.
 
 3. Technologies Used
 
