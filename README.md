@@ -25,9 +25,17 @@ The objective is to develop a simple computational tool that processes heart rat
 
 4. Methodology
 
-The project will use a sample dataset containing heart rate measurements.
+The project used a manually defined sample dataset containing eight heart rate measurements, expressed in beats per minute (BPM).
 
-Python will be used to process the measurements, calculate descriptive statistics and generate visual representations of the data.
+Python was used to process and analyse the dataset through the following steps:
+
+1. **Data Definition:** Created a list containing eight sample heart rate measurements.
+2. **Statistical Analysis:** Used NumPy to calculate the average, minimum and maximum heart rates.
+3. **Variability Analysis:** Calculated the standard deviation to examine the spread of the measurements around the mean.
+4. **Data Visualisation:** Used Matplotlib to generate a line graph illustrating changes across the eight measurements.
+5. **Results Interpretation:** Examined the calculated statistics and visualisation to describe the characteristics of the sample dataset.
+
+The dataset consists of illustrative values rather than measurements collected from actual participants. Therefore, the analysis is intended for educational purposes and does not provide a clinical assessment.
 
 5. Expected Outcomes
 
